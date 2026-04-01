@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #e0e1dd;
+  text-align: center;
+  padding: 20px;
+  transition: background-color 0.5s ease;
+}
+
+#game {
+  background: rgba(27, 38, 59, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+button {
+  background: #415a77;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #778da9;
+}
+
+#status {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#character {
+  margin-bottom: 15px;
+}
+#character img {
+  border-radius: 10px;
+  border: 2px solid #fff;
+}
+
+/* Background themes for each level */
+body.forest { background-color: #2e8b57; }
+body.caverns { background-color: #444; }
+body.swamp { background-color: #013220; }
+body.city { background-color: #1a1a40; }
+body.tower { background-color: #5a5a5a; }
+body.dragon { background-color: #8b0000; }
